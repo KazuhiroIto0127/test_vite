@@ -1,5 +1,5 @@
 import { createApp, h } from 'vue'
-import AdminApp from './components/AdminApp'
+import AdminApp from './components/AdminApp.vue'
 
 export function mountAdminApp(el) {
   createApp({

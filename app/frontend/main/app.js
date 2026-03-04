@@ -1,5 +1,5 @@
 import Vue from 'vue'
-import HomeApp from './components/HomeApp'
+import HomeApp from './components/HomeApp.vue'
 
 export function mountHomeApp(el) {
   new Vue({
