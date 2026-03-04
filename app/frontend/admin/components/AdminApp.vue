@@ -2,11 +2,22 @@
   <v-app>
     <v-main>
       <v-container class="py-6">
-        <v-btn class="mr-2" color="primary" @click="goTo('/')">Dashboard</v-btn>
-        <v-btn color="secondary" @click="goTo('/users')">Users</v-btn>
-        <div class="mt-4">
+        <v-card class="pa-4" color="red-lighten-5" rounded="lg" border>
+          <div class="d-flex align-center justify-space-between mb-4">
+            <div>
+              <div class="text-h6 text-red-darken-2">Admin Panel</div>
+              <div class="text-body-2 text-medium-emphasis">Vuetify UI enabled</div>
+            </div>
+            <v-chip color="red-darken-1" text-color="white">VUETIFY</v-chip>
+          </div>
+
+          <v-btn class="mr-2" color="red-darken-1" @click="goTo('/')">Dashboard</v-btn>
+          <v-btn color="red" variant="outlined" @click="goTo('/users')">Users</v-btn>
+
+          <v-divider class="my-4" />
+
           <router-view />
-        </div>
+        </v-card>
       </v-container>
     </v-main>
   </v-app>
