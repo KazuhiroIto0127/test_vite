@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "vite": "^7.3.1",
+    "vite-plugin-ruby": "^5.1.3"
+  }
+}
